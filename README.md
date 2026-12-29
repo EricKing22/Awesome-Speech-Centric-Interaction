@@ -107,23 +107,23 @@
 
 ### ⭐ Highlight Project List
 
-| Date | Work | Org | Paradigm | Why It Matters | Links |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **2026.12.18** | **GPT-Live-1.2** | OpenAI | Full-Duplex Audio–Video | Native duplex camera/screen + `speech_eagerness`. | [Announcement](https://openai.com/index/introducing-gpt-live-1-2/) |
-| **2026.12.17** | **Inkling Interaction** | Thinking Machines | Real-Time Omni + Forked Agents | 410B MoE omni with parallel forked agents. | [Announcement](https://thinkingmachines.ai/news/inkling-interaction/) · [Playground](https://playground.thinkingmachines.ai/) |
-| **2026.12.17** | **Muse Realtime Voice** | Meta | Agentic S2S + Async Delegation | Fast-thinking S2S with async agent delegation. | [Research](https://research.meta.ai/blog/muse-realtime-voice) · [Dev Blog](https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice) |
-| **2026.12.16** | **Gemini Live 1 & Duplex 1** | Google DeepMind | Native Full-Duplex AV + Live API | Google's first native audiovisual full-duplex model. | [Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) · [Model Card](https://deepmind.google/models/model-cards/gemini-live-duplex-1/) |
-| **2026.12.14** | **OpenAI Skydive** | OpenAI | Live Vision–Voice–Action (OS) | Live desktop video + voice OS control. | [Announcement](https://openai.com/index/meet-skydive/) |
-| **2026.12** | **AmphionLive** | AmphionTeam | Open Full-Duplex Voice Agent | Open 80 ms duplex + macOS/CLI control. | [Paper](https://arxiv.org/abs/2612.13684) · [Code](https://github.com/AmphionTeam/AmphionLive) |
-| **2026.11** | **Qwen-Audio-3.1-Live** | Alibaba Qwen | Hosted Full-Duplex + Delegation | Pause-free duplex frontend with async backends. | [Docs](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live) |
-| **2026.11** | **Higgs Realtime Duplex** | Boson AI | 45B MoE Omni + Live Avatar | 45B MoE omni duplex with live avatar. | [Blog](https://www.boson.ai/blog/higgs-realtime-duplex) · [API](https://www.boson.ai/higgs-realtime) |
-| **2026.11** | **Sage-Interaction** | InternLM | Omni Full-Duplex + Delegation | Open 9B audiovisual duplex + async tasks. | [Paper](https://arxiv.org/abs/2612.02084) · [Code](https://github.com/InternLM/Sage-Interaction) · [Project](https://internlm.github.io/Sage-Interaction/) |
-| **2026.11** | **MOSS-Live** | OpenMOSS | Real-Time Omni + Tool Coordination | Open audiovisual duplex with tool coordination. | [Code](https://github.com/OpenMOSS/MOSS-Live) |
-| **2026.09** | **Realtime-Venus** | Ant Group & THU | Dual-Loop Audio–Visual Delegation | Open 9B dual-loop audiovisual async delegation. | [Paper](https://arxiv.org/abs/2609.13814) · [Code](https://github.com/inclusionAI/Realtime-Venus) · [Model](https://huggingface.co/inclusionAI/Realtime-Venus) |
-| **2026.09** | **StepAudio 3 Realtime** | StepFun | Parallel Think–Speak–Act | Parallel private thinking, speaking, and tools. | [Paper](https://arxiv.org/abs/2609.14005) · [Project](https://stepaudiollm.github.io/step-audio-3-realtime/) |
-| **2026.07** | **Lychee-FD** | HITsz Lychee Team | Native Full-Duplex SLM | Hierarchical modality separation + semantic alignment. | [Paper](https://doi.org/10.18653/v1/2026.acl-long.419) · [Code](https://github.com/HITsz-TMG/Lychee-FD) |
-| **2026.05** | **Interaction Models** | Thinking Machines | Real-Time Frontend → Backend | Foundational frontend–backend delegation paradigm. | [Blog](https://thinkingmachines.ai/blog/interaction-models/) |
-| **2026.04** | **MiniCPM-o 4.5** | OpenBMB | Native Omni-Modal Full-Duplex | Open omni duplex with playback-aligned TAIL. | [Paper](https://arxiv.org/abs/2604.27393) · [Code](https://github.com/OpenBMB/MiniCPM-V) · [Model](https://huggingface.co/openbmb/MiniCPM-o-4_5) |
+| Date | Work | Org | Highlight | Links |
+| :--- | :---- | :--- | :------ | :--- |
+| **2026.12.18** | **GPT-Live-1.2** | OpenAI | Native duplex camera/screen + speech_eagerness. | [Announcement](https://openai.com/index/introducing-gpt-live-1-2/) |
+| **2026.12.17** | **Inkling Interaction** | Thinking Machines | 410B MoE omni with parallel forked agents. | [Announcement](https://thinkingmachines.ai/news/inkling-interaction/) · [Playground](https://playground.thinkingmachines.ai/) |
+| **2026.12.17** | **Muse Realtime Voice** | Meta | Fast-thinking S2S with async agent delegation. | [Research](https://research.meta.ai/blog/muse-realtime-voice) · [Dev Blog](https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice) |
+| **2026.12.16** | **Gemini Live 1 & Duplex 1** | Google DeepMind | Google's first native audiovisual full-duplex model. | [Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) · [Model Card](https://deepmind.google/models/model-cards/gemini-live-duplex-1/) |
+| **2026.12.14** | **OpenAI Skydive** | OpenAI | Live desktop video + voice OS control. | [Announcement](https://openai.com/index/meet-skydive/) |
+| **2026.12** | **AmphionLive** | AmphionTeam | Open full-duplex voice agent + macOS/CLI control. | [Paper](https://arxiv.org/abs/2612.13684) · [Code](https://github.com/AmphionTeam/AmphionLive) |
+| **2026.11** | **Qwen-Audio-3.1-Live** | Alibaba Qwen | Pause-free duplex frontend with async backends. | [Docs](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live) |
+| **2026.11** | **Higgs Realtime Duplex** | Boson AI | 45B MoE omni duplex with live avatar. | [Blog](https://www.boson.ai/blog/higgs-realtime-duplex) · [API](https://www.boson.ai/higgs-realtime) |
+| **2026.11** | **Sage-Interaction** | InternLM | Open 9B audiovisual duplex + async tasks. | [Paper](https://arxiv.org/abs/2612.02084) · [Code](https://github.com/InternLM/Sage-Interaction) · [Project](https://internlm.github.io/Sage-Interaction/) |
+| **2026.11** | **MOSS-Live** | OpenMOSS | Open audiovisual duplex with tool coordination. | [Code](https://github.com/OpenMOSS/MOSS-Live) |
+| **2026.09** | **Realtime-Venus** | Ant Group & THU | Open 9B dual-loop audiovisual async delegation. | [Paper](https://arxiv.org/abs/2609.13814) · [Code](https://github.com/inclusionAI/Realtime-Venus) · [Model](https://huggingface.co/inclusionAI/Realtime-Venus) |
+| **2026.09** | **StepAudio 3 Realtime** | StepFun | Parallel private thinking, speaking, and tools. | [Paper](https://arxiv.org/abs/2609.14005) · [Project](https://stepaudiollm.github.io/step-audio-3-realtime/) |
+| **2026.07** | **Lychee-FD** | HITsz Lychee Team | Native full-duplex SLM with hierarchical modality separation. | [Paper](https://doi.org/10.18653/v1/2026.acl-long.419) · [Code](https://github.com/HITsz-TMG/Lychee-FD) |
+| **2026.05** | **Interaction Models** | Thinking Machines | Foundational frontend–backend delegation paradigm. | [Blog](https://thinkingmachines.ai/blog/interaction-models/) |
+| **2026.04** | **MiniCPM-o 4.5** | OpenBMB | Open omni duplex with playback-aligned TAIL. | [Paper](https://arxiv.org/abs/2604.27393) · [Code](https://github.com/OpenBMB/MiniCPM-V) · [Model](https://huggingface.co/openbmb/MiniCPM-o-4_5) |
 
 > 💡 *Building a new Full-Duplex SLM, Live Computer-Use Agent, or Voice Agent Benchmark? [Open a PR or Issue](#contributing) to get featured on the Frontier Radar!*
 
